@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Credit score assignment</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <form id="myForm"
+      action=""
+      class="w-[400px] h-[400px] shadow bg-[#ffffff] rounded-sm mt-[40px] mx-auto shadow p-8"
+    >
+      <div>
+        <label for="creditScore">Credit Score</label>
+        <input 
+          class="border border-1 border-[#CDD193] rounded-sm p-2 mb-[20px] w-full"
+          type="number"
+          id="creditScore" 
+          placeholder="input your credit score"
+        />
+      </div>
+      
+      <p id="displayMessage"></p>
+      <div>
+        <label for="Amount">Amount</label>
+        <input
+          class="border border-1 border-[#CDD193] rounded-sm p-2 mb-[20px] w-full"
+          type="number"
+          id="Amount"
+          placeholder="Amount to borrow"
+        />
+      </div>
+      <input
+        type="submit"
+        class="h-[40px] bg-[#02532E] text-[#ffffff] font-bold hover:bg-[#013A20] rounded-sm w-full"
+      />
+      
+      <p id="displayMessage2"></p>
+    </form>
+
+    <script src="credit-score.js"></script>
+  </body>
+</html>
